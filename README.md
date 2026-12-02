@@ -3,7 +3,7 @@
 _The code may not compile now, because it undergoes a rewrite. Please consult GitHub Actions for successfully compiled past versions._
 
 This is a preliminary (and very partial) formalization of
-[Algebraic Theory of General Topology](https://math.portonvictor.org/algebraic-general-topology-and-math-synthesis/).
+[Algebraic Theory of General Topology](https://math.portonvictor.org/algebraic-general-topology-and-math-synthesis/) (space-in-general).
 
 Please, **[donate](https://science-dao.org/donation/)** for me to pay for ChatGPT credits to finish this project.
 
